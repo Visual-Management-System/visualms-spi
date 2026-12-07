@@ -6,9 +6,9 @@
 
     <groupId>ru.visualms</groupId>
     <artifactId>visualms-spi</artifactId>
-    <version>1.4.0-SNAPSHOT</version>
+    <version>1.5.0-SNAPSHOT</version>
     <name>visualms-spi</name>
-    <description>Contracts for visualms plugins: metrics, raw values, report data, widget types. No dependencies.</description>
+    <description>Contracts for visualms plugins: metrics, raw values, report data, widget types, data intake. No dependencies.</description>
 
     <licenses>
         <license>
