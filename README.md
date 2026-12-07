@@ -69,6 +69,13 @@ After changes — `install` here, then build the visualms backend.
 `examples/kpi` — a plugin on 1.2: WAULT by area and by income, the renewal rate of the last 12 months, the aging of
 the debt. Build it after `install` here: `./mvnw -o -f examples/kpi/pom.xml package`; the jar goes into `plugins`.
 
+`examples/intake-demo` — a test plugin of data intake on 1.5: a setting of every type (with groups, conditional
+visibility, a pattern, choices read by «Проверить», a table of mappings), four presets, four streams (dated with a
+schedule, a dictionary, one without raw records) and the targets `accrual` and `payment`. It makes up 1C-like
+documents from a seed — each run changes a share of them and drops a few — or reads a real 1C OData service; the
+«Отладка» (debugging) settings make it fail, slow down or submit bad records on purpose. Build:
+`./mvnw -o -f examples/intake-demo/pom.xml package`.
+
 ## Changes
 
 - **1.5.0** — data intake (`ru.visualms.spi.intake`): `VisualmsPlugin.kinds()` (`METRICS`, `PULL`, `TARGET`),
